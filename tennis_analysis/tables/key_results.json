@@ -1,0 +1,25 @@
+{
+  "tour": "ATP",
+  "years": [
+    2010,
+    2024
+  ],
+  "raw_matches": 42571,
+  "completed_matches": 36804,
+  "comeback_bo3": 0.18913263584205198,
+  "comeback_bo5": 0.21787008642319486,
+  "highest_upset_surface": "Clay",
+  "highest_ace_rate_surface": "Grass",
+  "home_win_rate": 0.4695568632160442,
+  "home_n": 8327,
+  "home_scope": "All mapped standard tour events",
+  "home_odds_ratio": 1.1391678847641589,
+  "home_odds_ratio_ci": [
+    1.0834031437400564,
+    1.1978029389855724
+  ],
+  "home_model_n": 36704,
+  "home_model_clusters": 950,
+  "mapped_matches": 36804,
+  "unmapped_matches": 0
+}

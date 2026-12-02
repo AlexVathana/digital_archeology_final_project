@@ -1,0 +1,25 @@
+{
+  "tour": "WTA",
+  "years": [
+    2010,
+    2024
+  ],
+  "raw_matches": 39834,
+  "completed_matches": 34399,
+  "comeback_bo3": 0.17590627634524258,
+  "comeback_bo5": null,
+  "highest_upset_surface": "Grass",
+  "highest_ace_rate_surface": "Grass",
+  "home_win_rate": 0.4468847352024922,
+  "home_n": 6420,
+  "home_scope": "All mapped standard tour events",
+  "home_odds_ratio": 1.0447944677954353,
+  "home_odds_ratio_ci": [
+    0.9866725892434483,
+    1.1063401292752548
+  ],
+  "home_model_n": 34249,
+  "home_model_clusters": 831,
+  "mapped_matches": 34399,
+  "unmapped_matches": 0
+}
